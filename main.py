@@ -446,4 +446,5 @@ def main() -> None:
         print("\nРабота прервана.")
 
 
-main()
+if __name__ == "__main__":
+    main()
